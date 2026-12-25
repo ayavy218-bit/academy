@@ -65,6 +65,15 @@ h1,h2,.logo,.tile b,.box b{font-family:Cairo,Tahoma,sans-serif!important;font-we
 #done .card{background:#FFFCF6;border-radius:120px 120px 24px 24px;padding:50px 24px 28px;text-align:center;max-width:360px;position:relative;overflow:hidden}#done p{margin-bottom:16px}
 #done i{position:absolute;top:0;left:var(--x);color:#E3B45C;font-size:1.6rem;animation:fall 2s var(--d) ease-in infinite;pointer-events:none}@keyframes fall{to{transform:translateY(280px) rotate(180deg);opacity:0}}
 .ph{color:#702D3C;text-align:center;margin:22px 0 10px;font-size:1.4rem}.price strong{display:block;font-size:2.8rem;color:#702D3C;line-height:1.3}.price span{display:block}
+.hero+section{position:relative;z-index:2;margin-top:-55px}
+.tiles .tile:last-child:nth-child(odd){grid-column:1/-1}
+label[hidden]{display:none}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:20px 0}
+.plan{background:#fff;border:3px solid #E3B45C;border-radius:28px;overflow:hidden;padding-bottom:6px;text-align:center}
+.plan h3{background:#702D3C;color:#E3B45C;font-size:1.5rem;padding:12px}.plan>p{padding:8px;color:#702D3C;font-weight:600}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 12px;padding:14px 4px;border-top:2px dashed #EBD7AC;text-decoration:none;color:inherit;text-align:start}
+.row b{display:block;font-size:1.2rem;color:#702D3C}.row small{display:block;font-size:.82rem}.row strong{font-size:2.2rem;color:#702D3C;text-align:center;line-height:1.1;white-space:nowrap}
+#sum[hidden]{display:none}
 </style></head><body>
 <header><div class="in"><a href="#home" class="logo" style="display:flex;gap:8px;align-items:center;text-decoration:none">مَديح</a><a class="btn" href="#join">سجّلي الآن</a></div></header>
 <div class="view" id="v-home"><section class="hero"><svg class="spin a" viewBox="0 0 100 100" fill="none" stroke="#E3B45C" stroke-width="1.5" aria-hidden="true"><path d="M22 22h56v56H22zM50 10l40 40-40 40-40-40z"/><circle cx="50" cy="50" r="18"/></svg><svg class="spin b" viewBox="0 0 100 100" fill="none" stroke="#E3B45C" stroke-width="1.5" aria-hidden="true"><path d="M22 22h56v56H22zM50 10l40 40-40 40-40-40z"/><circle cx="50" cy="50" r="18"/></svg><div class="ayah">﴿ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا ﴾<small>المزمل: ٤</small></div><h1>خلّي القرآن<br><em>رفيق يومك</em></h1><p>أكاديمية مَديح: قرآن وعلوم شرعية أونلاين، للنساء والفتيات والأطفال.</p><a class="btn big" href="#join">احجزي حصتك التجريبية المجانية</a></section>
@@ -80,7 +89,7 @@ h1,h2,.logo,.tile b,.box b{font-family:Cairo,Tahoma,sans-serif!important;font-we
 <div id="qr" hidden><p>يناسبك: <b id="qp"></b></p><a class="btn" href="#join" id="qj">سجّلي فيه</a> <button class="btn" data-go="q1">من الأول</button></div></div></section>
 <section style="text-align:center"><a class="btn" href="https://wa.me/?text=%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D9%85%D9%8E%D8%AF%D9%8A%D8%AD%20%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%3A%20https%3A%2F%2Fayavy218-bit.github.io%2Facademy%2F" target="_blank" rel="noopener">شاركي الأكاديمية مع صاحبتك</a></section></div>
 <div class="view" id="v-programs"><section><div class="in"><a class="back" href="#home">→ الرئيسية</a><h2>ماذا تتعلمين؟</h2><div class="grid"><a class="box" href="#join" data-p="القرآن والتجويد"><b>القرآن والتجويد</b>حفظ ومراجعة وتصحيح تلاوة.<br><u>سجّلي في هذا البرنامج</u></a><a class="box" href="#join" data-p="التفسير والحديث"><b>التفسير والحديث</b>فهم معاني الآيات والأحاديث.<br><u>سجّلي في هذا البرنامج</u></a><a class="box" href="#join" data-p="العقيدة والفقه والسيرة"><b>العقيدة والفقه والسيرة</b>أساسيات دينك خطوة بخطوة.<br><u>سجّلي في هذا البرنامج</u></a><a class="box" href="#join" data-p="القرآن والتجويد"><b>حلقات منتظمة</b>متابعة مستمرة للحفظ والمراجعة.<br><u>سجّلي</u></a><a class="box" href="#join" data-p="القرآن والتجويد"><b>برامج تأسيسية</b>للمبتدئات من أول خطوة.<br><u>سجّلي</u></a><a class="box" href="#join" data-p="العقيدة والفقه والسيرة"><b>برامج متقدمة</b>لمن تريد التعمق في العلم.<br><u>سجّلي</u></a></div></div></section></div>
-<div class="view" id="v-kids"><section class="kids"><div class="sky" aria-hidden="true"><svg viewBox="0 0 300 90" fill="#E3B45C"><path d="M50 12a32 32 0 1 0 28 48 26 26 0 0 1-28-48z"/><path class="tw" style="animation-delay:0.0s" d="M120 15l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="tw" style="animation-delay:0.3s" d="M175 45l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="tw" style="animation-delay:0.6s" d="M225 10l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="tw" style="animation-delay:0.8999999999999999s" d="M270 50l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></svg></div><div class="in"><a class="back" href="#home">→ الرئيسية</a><br><h2>قسم الأطفال</h2><p>نحبّب أطفالكم في القرآن بأسلوب بسيط ومشجّع.</p><br><div class="grid">
+<div class="view" id="v-kids"><section class="kids"><div class="sky" aria-hidden="true"><svg viewBox="0 0 300 90" fill="#E3B45C"><path d="M50 12a32 32 0 1 0 28 48 26 26 0 0 1-28-48z"/><path class="tw" style="animation-delay:0.0s" d="M120 15l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="tw" style="animation-delay:0.3s" d="M175 45l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="tw" style="animation-delay:0.6s" d="M225 10l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="tw" style="animation-delay:0.8999999999999999s" d="M270 50l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></svg></div><div class="in"><a class="back" href="#home">→ الرئيسية</a><br><h2>قسم الأطفال</h2><p>نحبّب أطفالكم في القرآن بأسلوب بسيط ومشجّع.</p><p><b>بنات من 5 إلى 13 سنة، وأولاد من 5 إلى 10 سنوات.</b></p><br><div class="grid">
 <div class="box"><b>حفظ السور القصيرة</b>بالتكرار والتشجيع.</div>
 <div class="box"><b>القراءة الصحيحة</b>نطق الحروف والتجويد المبسط.</div>
 <div class="box"><b>الأذكار والآداب</b>أخلاق المسلم الصغير.</div><div class="box"><b>قصص القرآن</b>حكايات تقرّب المعاني للصغار.</div><div class="box"><b>أحاديث قصيرة</b>حديث سهل وتطبيقه.</div><div class="box"><b>تشجيع ومتابعة</b>نحتفل بكل إنجاز صغير.</div></div>
@@ -94,6 +103,7 @@ h1,h2,.logo,.tile b,.box b{font-family:Cairo,Tahoma,sans-serif!important;font-we
 <label>كود الدولة<select id="cc"><option value="20">مصر +20</option><option value="966">السعودية +966</option><option value="971">الإمارات +971</option><option value="965">الكويت +965</option><option value="974">قطر +974</option><option value="968">عمان +968</option><option value="973">البحرين +973</option><option value="962">الأردن +962</option><option value="218">ليبيا +218</option><option value="249">السودان +249</option><option value="212">المغرب +212</option><option value="213">الجزائر +213</option><option value="">دولة أخرى</option></select></label>
 <label>رقم الواتساب<input name="whatsapp" type="tel" inputmode="tel" dir="ltr" autocomplete="tel-national" required><small id="werr" role="alert" style="color:#9B2335"></small></label>
 <label>التسجيل لـ<select name="ageGroup" required><option value="">اختاري</option><option>امرأة</option><option>فتاة</option><option>طفل</option></select></label>
+<label id="gbox" hidden>ولد ولا بنت؟<select id="gender"><option value="">اختاري</option><option>بنت</option><option>ولد</option></select></label>
 <label>البرنامج<select name="program" required><option value="">اختاري</option><option>القرآن والتجويد</option><option>التفسير والحديث</option><option>العقيدة والفقه والسيرة</option><option>برنامج الأطفال</option><option>باقة العلوم الشرعية</option></select></label>
 <label>الدولة<input name="country"></label>
 <label>السن<input name="age" type="number" min="3" max="90" required></label>
@@ -104,23 +114,34 @@ h1,h2,.logo,.tile b,.box b{font-family:Cairo,Tahoma,sans-serif!important;font-we
 
 </div>
 <div class="view" id="v-why"><section><div class="in"><a class="back" href="#home">→ الرئيسية</a><h2>لماذا مَديح؟</h2><div class="grid"><div class="box"><b>معلمات متخصصات</b>لكل مجال معلمته.</div><div class="box"><b>مراعاة المستوى</b>برنامج يناسبك أنتِ.</div><div class="box"><b>من بيتك</b>Zoom أو Google Meet.</div><div class="box"><b>مواعيد مرنة</b>بالاتفاق مع الإدارة.</div></div><br><h2>خطوات الالتحاق</h2><ol style="max-width:22em;margin:auto"><li>اختاري البرنامج</li><li>املئي الاستمارة</li><li>نتواصل معك على واتساب</li><li>نتفق على الموعد وتبدئين</li></ol></div></section></div>
-<div class="view" id="v-faq"><section><div class="in"><a class="back" href="#home">→ الرئيسية</a><h2>أسئلة شائعة</h2><details><summary>هل الدراسة أونلاين؟</summary><p>نعم، على Zoom أو Google Meet.</p></details><details><summary>كيف أسجل؟</summary><p>املئي الاستمارة وسنتواصل معك على واتساب.</p></details><details><summary>هل يوجد قسم للأطفال؟</summary><p>نعم، ويمكنك تسجيل طفلك من نفس الاستمارة.</p></details><details><summary>متى المواعيد؟</summary><p>تُحدد بالاتفاق مع الإدارة.</p></details></div></section></div>
-<div class="view" id="v-prices"><section><div class="in"><a class="back" href="#home">→ الرئيسية</a><h2>الأسعار</h2><p style="text-align:center;font-weight:800">أول حصة تجريبية ببلاش</p><h3 class="ph">الأطفال</h3><div class="grid"><a class="box price" href="#join" data-p="برنامج الأطفال" data-k="فردي"><b>فردي</b><strong>500</strong><span>جنيه / شهريًا</span><small style="display:block">4 حصص، مرة في الأسبوع</small><br><u>سجّلي</u></a><a class="box price" href="#join" data-p="برنامج الأطفال" data-k="جماعي"><b>جماعي</b><strong>350</strong><span>جنيه / شهريًا</span><small style="display:block">4 حصص، مرة في الأسبوع<br>المجموعة 6 طالبات بحد أقصى</small><br><u>سجّلي</u></a></div><h3 class="ph">الكبار</h3><div class="grid"><a class="box price" href="#join" data-p="القرآن والتجويد" data-k="فردي"><b>فردي</b><strong>400</strong><span>جنيه / شهريًا</span><small style="display:block">4 حصص، مرة في الأسبوع</small><br><u>سجّلي</u></a><a class="box price" href="#join" data-p="القرآن والتجويد" data-k="جماعي"><b>جماعي</b><strong>250</strong><span>جنيه / شهريًا</span><small style="display:block">4 حصص، مرة في الأسبوع<br>المجموعة 6 طالبات بحد أقصى</small><br><u>سجّلي</u></a></div><h3 class="ph">العلوم الشرعية</h3><div class="grid"><a class="box price" href="#join" data-p="باقة العلوم الشرعية" data-k=""><b>باقة العلوم الشرعية</b><strong>600</strong><span>جنيه / شهريًا</span><small style="display:block">4 حصص، مرة في الأسبوع</small><br><u>سجّلي</u></a></div></div></section></div>
+<div class="view" id="v-faq"><section><div class="in"><a class="back" href="#home">→ الرئيسية</a><h2>أسئلة شائعة</h2><details><summary>هل الدراسة أونلاين؟</summary><p>نعم، على Zoom أو Google Meet.</p></details><details><summary>كيف أسجل؟</summary><p>املئي الاستمارة وسنتواصل معك على واتساب.</p></details><details><summary>هل يوجد قسم للأطفال؟</summary><p>نعم، ويمكنك تسجيل طفلك من نفس الاستمارة. بنات من 5 إلى 13 سنة، وأولاد من 5 إلى 10 سنوات.</p></details><details><summary>متى المواعيد؟</summary><p>تُحدد بالاتفاق مع الإدارة.</p></details></div></section></div>
+<div class="view" id="v-prices"><section><div class="in"><a class="back" href="#home">→ الرئيسية</a><h2>الأسعار</h2><p style="text-align:center;font-weight:800">4 حصص في الشهر، مرة كل أسبوع<br>أول حصة تجريبية ببلاش</p>
+<div class="plans"><div class="plan"><h3>باقات الفردي</h3><p>معلمة لكِ وحدك</p><a class="row" href="#join" data-p="برنامج الأطفال" data-k="فردي"><span><b>أطفال</b><small>نصف ساعة</small></span><strong>500<small>جنيه / شهر</small></strong></a><a class="row" href="#join" data-p="القرآن والتجويد" data-k="فردي"><span><b>كبار</b><small>ساعة</small></span><strong>400<small>جنيه / شهر</small></strong></a></div><div class="plan"><h3>باقات الجماعي</h3><p>مجموعة صغيرة وسعر أوفر</p><a class="row" href="#join" data-p="برنامج الأطفال" data-k="جماعي"><span><b>أطفال</b><small>ساعة، 6 أطفال بحد أقصى</small></span><strong>350<small>جنيه / شهر</small></strong></a><a class="row" href="#join" data-p="القرآن والتجويد" data-k="جماعي"><span><b>كبار</b><small>ساعتان، 6 طالبات بحد أقصى</small></span><strong>250<small>جنيه / شهر</small></strong></a><a class="row" href="#join" data-p="باقة العلوم الشرعية" data-k="جماعي"><span><b>علوم شرعية</b><small>ساعة، للكبار، 6 طالبات بحد أقصى</small></span><strong>600<small>جنيه / شهر</small></strong></a></div></div><p style="text-align:center">اضغطي على الباقة للتسجيل</p></div></section></div>
 <footer><p class="logo" style="color:#fff">مَديح</p><p>للتواصل: <a href="https://wa.me/201043440737"><bdi dir="ltr">01043440737</bdi></a></p></footer>
 <nav class="bar"><a href="#home">الرئيسية</a><a href="#kids">الأطفال</a><a class="main" href="#join">التسجيل</a><a href="https://wa.me/201043440737" target="_blank" rel="noopener">واتساب</a></nav>
-<div id="done" hidden role="dialog" aria-label="تم التسجيل"><div class="card"><i style="--x:8%;--d:0s">✦</i><i style="--x:25%;--d:0.4s">✦</i><i style="--x:45%;--d:0.15s">✦</i><i style="--x:65%;--d:0.55s">✦</i><i style="--x:82%;--d:0.25s">✦</i><i style="--x:92%;--d:0.7s">✦</i><h2>تم التسجيل</h2><p>وصلنا طلبك، وهنتواصل معك على واتساب لتحديد الحصة التجريبية المجانية.</p><button class="btn" onclick="done.hidden=true;location.hash='home'">تمام</button></div></div>
+<div id="done" hidden role="dialog" aria-label="تم التسجيل"><div class="card"><i style="--x:8%;--d:0s">✦</i><i style="--x:25%;--d:0.4s">✦</i><i style="--x:45%;--d:0.15s">✦</i><i style="--x:65%;--d:0.55s">✦</i><i style="--x:82%;--d:0.25s">✦</i><i style="--x:92%;--d:0.7s">✦</i><h2>تم التسجيل</h2><p>وصلنا طلبك، وهنتواصل معك على واتساب لتحديد الحصة التجريبية المجانية.</p><p id="sum" style="background:#FBF0D9;border-radius:14px;padding:10px;font-weight:800;color:#702D3C"></p><button class="btn" onclick="done.hidden=true;location.hash='home'">تمام</button></div></div>
 <script>
 const URL_ = 'https://script.google.com/macros/s/AKfycbx26fKSxzLftUVzOqGBCKqbgkWQ8gpK1YDtW43ny15EXSugpmkOREEj5uafJL70PDut/exec';
 const f = document.getElementById('f'), msg = document.getElementById('msg'), b = f.querySelector('button');
 f.addEventListener('submit', async e => {
   e.preventDefault();
   if (!checkNumber()) { f.elements.whatsapp.focus(); return; }
+  const child = f.elements.ageGroup.value === 'طفل';
+  if (child && gender.value === 'ولد' && Number(f.elements.age.value) > 10) { msg.textContent = 'الأولاد من 5 إلى 10 سنوات فقط.'; return; }
+  if (f.elements.program.value === 'باقة العلوم الشرعية' && child) { msg.textContent = 'باقة العلوم الشرعية للكبار فقط.'; return; }
+  const age = Number(f.elements.age.value);
+  if (f.elements.ageGroup.value === 'طفل' && (age < 5 || age > 13)) { msg.textContent = 'قسم الأطفال: بنات من 5 إلى 13 سنة، وأولاد من 5 إلى 10 سنوات.'; return; }
   b.disabled = true; msg.textContent = 'جارٍ الإرسال...';
   const d = new URLSearchParams(new FormData(f));
+  const kind = document.getElementById('kind').value, prog = f.elements.program.value, kid = f.elements.ageGroup.value === 'طفل';
+  const price = prog === 'باقة العلوم الشرعية' ? 600 : kind === 'فردي' ? (kid ? 500 : 400) : kind === 'جماعي' ? (kid ? 350 : 250) : 0;
+  sum.textContent = price ? 'سعر باقتك: ' + price + ' جنيه في الشهر (4 حصص)' : '';
+  sum.hidden = !price;
   d.set('whatsapp', fullNumber());
   const k = document.getElementById('kind').value;
   if (k) d.set('program', d.get('program') + ' (' + k + ')');
   d.set('phone', d.get('whatsapp'));
+  if (gender.value && f.elements.ageGroup.value === 'طفل') d.set('ageGroup', d.get('ageGroup').replace('طفل', 'طفل (' + gender.value + ')'));
   d.set('ageGroup', d.get('ageGroup') + ' - ' + d.get('age') + ' سنة');
   try {
     const r = await fetch(URL_, { method: 'POST', body: d });
@@ -161,4 +182,13 @@ function checkNumber(){
 }
 f.elements.whatsapp.addEventListener('blur', () => { if (f.elements.whatsapp.value) checkNumber(); });
 document.querySelectorAll('[data-k]').forEach(c => c.addEventListener('click', () => { document.getElementById('kind').value = c.dataset.k; if (c.dataset.p === 'برنامج الأطفال') f.elements.ageGroup.value = 'طفل'; }));
+function sync(){
+  const child = f.elements.ageGroup.value === 'طفل';
+  gbox.hidden = !child; gender.required = child;
+  const pack = f.elements.program.value === 'باقة العلوم الشرعية';
+  if (pack) document.getElementById('kind').value = 'جماعي';
+  document.getElementById('kind').options[1].disabled = pack;
+}
+f.addEventListener('change', sync); f.addEventListener('reset', () => setTimeout(sync));
+addEventListener('hashchange', sync); sync();
 </script></body></html>
