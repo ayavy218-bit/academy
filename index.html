@@ -74,6 +74,7 @@ label[hidden]{display:none}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 12px;padding:14px 4px;border-top:2px dashed #EBD7AC;text-decoration:none;color:inherit;text-align:start}
 .row b{display:block;font-size:1.2rem;color:#702D3C}.row small{display:block;font-size:.82rem}.row strong{font-size:2.2rem;color:#702D3C;text-align:center;line-height:1.1;white-space:nowrap}
 #sum[hidden]{display:none}
+#live[hidden]{display:none}
 </style></head><body>
 <header><div class="in"><a href="#home" class="logo" style="display:flex;gap:8px;align-items:center;text-decoration:none">مَديح</a><a class="btn" href="#join">سجّلي الآن</a></div></header>
 <div class="view" id="v-home"><section class="hero"><svg class="spin a" viewBox="0 0 100 100" fill="none" stroke="#E3B45C" stroke-width="1.5" aria-hidden="true"><path d="M22 22h56v56H22zM50 10l40 40-40 40-40-40z"/><circle cx="50" cy="50" r="18"/></svg><svg class="spin b" viewBox="0 0 100 100" fill="none" stroke="#E3B45C" stroke-width="1.5" aria-hidden="true"><path d="M22 22h56v56H22zM50 10l40 40-40 40-40-40z"/><circle cx="50" cy="50" r="18"/></svg><div class="ayah">﴿ وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا ﴾<small>المزمل: ٤</small></div><h1>خلّي القرآن<br><em>رفيق يومك</em></h1><p>أكاديمية مَديح: قرآن وعلوم شرعية أونلاين، للنساء والفتيات والأطفال.</p><a class="btn big" href="#join">احجزي حصتك التجريبية المجانية</a></section>
@@ -99,17 +100,18 @@ label[hidden]{display:none}
 <div class="view" id="v-about"><section><div class="in" style="text-align:center"><a class="back" href="#home">→ الرئيسية</a><h2>عن مَديح</h2><p>أكاديمية متخصصة في القرآن الكريم والعلوم الشرعية للنساء والفتيات والأطفال. نهتم بالتدرج في التعلم ومراعاة مستوى كل طالبة.</p><p>الدراسة عن بُعد على Zoom أو Google Meet، والمواعيد بالاتفاق مع الإدارة.</p><br><a class="btn" style="background:#E3B45C" href="#join">سجّلي الآن</a></div></section></div>
 <div class="view" id="v-join"><section><a class="back" href="#home">→ الرئيسية</a><h2>التسجيل</h2>
 <form id="f"><p style="text-align:center;font-weight:800;color:#702D3C">أول حصة تجريبية ببلاش</p>
+<label>التسجيل لـ<select name="ageGroup" required><option value="">اختاري</option><option>امرأة</option><option>فتاة</option><option>طفل</option></select></label>
+<label id="gbox" hidden>ولد ولا بنت؟<select id="gender"><option value="">اختاري</option><option>بنت</option><option>ولد</option></select></label>
+<label>السن<input name="age" type="number" min="3" max="90" required></label>
+<label>البرنامج<select name="program" required><option value="">اختاري</option><option>القرآن والتجويد</option><option>التفسير والحديث</option><option>العقيدة والفقه والسيرة</option><option>برنامج الأطفال</option><option>باقة العلوم الشرعية</option></select></label>
+<label>نوع الحصة<select id="kind"><option value="">اختاري</option><option>فردي</option><option>جماعي</option></select></label>
+<p id="live" role="status" hidden style="background:#FBF0D9;border-radius:14px;padding:10px;text-align:center;font-weight:800;color:#702D3C"></p>
+<label>المستوى<select name="level" required><option value="">اختاري</option><option>مبتدئ</option><option>متوسط</option><option>متقدم</option></select></label>
+<label>الوقت المناسب<select name="contactTime" required><option value="">اختاري</option><option>صباحًا</option><option>بعد الظهر</option><option>مساءً</option></select></label>
 <label>اسم الطالبة أو الطفل<input name="fullname" required></label>
 <label>كود الدولة<select id="cc"><option value="20">مصر +20</option><option value="966">السعودية +966</option><option value="971">الإمارات +971</option><option value="965">الكويت +965</option><option value="974">قطر +974</option><option value="968">عمان +968</option><option value="973">البحرين +973</option><option value="962">الأردن +962</option><option value="218">ليبيا +218</option><option value="249">السودان +249</option><option value="212">المغرب +212</option><option value="213">الجزائر +213</option><option value="">دولة أخرى</option></select></label>
 <label>رقم الواتساب<input name="whatsapp" type="tel" inputmode="tel" dir="ltr" autocomplete="tel-national" required><small id="werr" role="alert" style="color:#9B2335"></small></label>
-<label>التسجيل لـ<select name="ageGroup" required><option value="">اختاري</option><option>امرأة</option><option>فتاة</option><option>طفل</option></select></label>
-<label id="gbox" hidden>ولد ولا بنت؟<select id="gender"><option value="">اختاري</option><option>بنت</option><option>ولد</option></select></label>
-<label>البرنامج<select name="program" required><option value="">اختاري</option><option>القرآن والتجويد</option><option>التفسير والحديث</option><option>العقيدة والفقه والسيرة</option><option>برنامج الأطفال</option><option>باقة العلوم الشرعية</option></select></label>
-<label>الدولة<input name="country"></label>
-<label>السن<input name="age" type="number" min="3" max="90" required></label>
-<label>نوع الحصة<select id="kind"><option value="">اختاري</option><option>فردي</option><option>جماعي</option></select></label>
-<label>المستوى<select name="level" required><option value="">اختاري</option><option>مبتدئ</option><option>متوسط</option><option>متقدم</option></select></label>
-<label>الوقت المناسب<select name="contactTime" required><option value="">اختاري</option><option>صباحًا</option><option>بعد الظهر</option><option>مساءً</option></select></label>
+<label id="cbox" hidden>الدولة<input name="country"></label>
 <button class="btn">إرسال الطلب</button><p id="msg" role="status"></p></form></section>
 
 </div>
@@ -133,14 +135,15 @@ f.addEventListener('submit', async e => {
   if (f.elements.ageGroup.value === 'طفل' && (age < 5 || age > 13)) { msg.textContent = 'قسم الأطفال: بنات من 5 إلى 13 سنة، وأولاد من 5 إلى 10 سنوات.'; return; }
   b.disabled = true; msg.textContent = 'جارٍ الإرسال...';
   const d = new URLSearchParams(new FormData(f));
-  const kind = document.getElementById('kind').value, prog = f.elements.program.value, kid = f.elements.ageGroup.value === 'طفل';
-  const price = prog === 'باقة العلوم الشرعية' ? 600 : kind === 'فردي' ? (kid ? 500 : 400) : kind === 'جماعي' ? (kid ? 350 : 250) : 0;
+    const price = priceOf();
   sum.textContent = price ? 'سعر باقتك: ' + price + ' جنيه في الشهر (4 حصص)' : '';
   sum.hidden = !price;
   d.set('whatsapp', fullNumber());
   const k = document.getElementById('kind').value;
   if (k) d.set('program', d.get('program') + ' (' + k + ')');
   d.set('phone', d.get('whatsapp'));
+  const cs = document.getElementById('cc');
+  if (cs.value) d.set('country', cs.selectedOptions[0].text.split(' +')[0]);
   if (gender.value && f.elements.ageGroup.value === 'طفل') d.set('ageGroup', d.get('ageGroup').replace('طفل', 'طفل (' + gender.value + ')'));
   d.set('ageGroup', d.get('ageGroup') + ' - ' + d.get('age') + ' سنة');
   try {
@@ -182,7 +185,18 @@ function checkNumber(){
 }
 f.elements.whatsapp.addEventListener('blur', () => { if (f.elements.whatsapp.value) checkNumber(); });
 document.querySelectorAll('[data-k]').forEach(c => c.addEventListener('click', () => { document.getElementById('kind').value = c.dataset.k; if (c.dataset.p === 'برنامج الأطفال') f.elements.ageGroup.value = 'طفل'; }));
+function priceOf(){
+  const k = document.getElementById('kind').value, p = f.elements.program.value, kid = f.elements.ageGroup.value === 'طفل';
+  if (p === 'باقة العلوم الشرعية') return 600;
+  if (!p) return 0;
+  return k === 'فردي' ? (kid ? 500 : 400) : k === 'جماعي' ? (kid ? 350 : 250) : 0;
+}
 function sync(){
+  setTimeout(() => {
+    const n = priceOf(), live = document.getElementById('live');
+    live.hidden = !n; live.textContent = 'السعر: ' + n + ' جنيه في الشهر (4 حصص)، وأول حصة تجريبية ببلاش';
+    document.getElementById('cbox').hidden = document.getElementById('cc').value !== '';
+  });
   const child = f.elements.ageGroup.value === 'طفل';
   gbox.hidden = !child; gender.required = child;
   const pack = f.elements.program.value === 'باقة العلوم الشرعية';
